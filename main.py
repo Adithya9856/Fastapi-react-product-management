@@ -16,7 +16,6 @@ app.add_middleware(CORSMiddleware,
 database_model.Base.metadata.create_all(bind=engine)
 
 
-
 @app.get("/")
 def greet():
      return "hi adithya"
