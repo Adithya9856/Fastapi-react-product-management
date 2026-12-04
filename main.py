@@ -21,10 +21,7 @@ database_model.Base.metadata.create_all(bind=engine)
 def greet():
      return "hi adithya"
 
-products=[Product(id=1,name="phone",des="normal phone",price=15000,quantity=10),
-          Product(id=2,name="laptop",des="gaming",price=100000,quantity=5),
-          Product(id=3,name="pen",des="blue ink",price=10,quantity=100),
-          Product(id=4,name="tab",des="watching videos",price=10000,quantity=10)]
+
 
 def get_db():
      db=session()
